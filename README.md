@@ -162,6 +162,7 @@ Project characteristics
 
 | Source | Description |
 |:-------|:------------|
+| [First Check Atlas · Open source](https://creditable.vc/first-check/traction/open-source) | Pre-seed and seed announcements with public release or adoption evidence, source dates and named investors. [CSV](https://creditable.vc/first-check/traction/export?topic=open-source&format=csv) · [JSON](https://creditable.vc/first-check/traction/export?topic=open-source&format=json) |
 | [GitHub Sponsors](https://github.com/sponsors) | [List of dependencies for projects owned by the currently authenticated user](https://github.com/sponsors/explore) (i.e. you). CSV export available. |
 | [jonathimer/awesome-oss-investors](https://github.com/jonathimer/awesome-oss-investors) | List of VCs investing in commercial open-source startups |
 | [Kivach](https://kivach.org/) | "cascading funding": donations to a project redistrbuted upstream |
