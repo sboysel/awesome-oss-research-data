@@ -112,6 +112,7 @@ Project characteristics
 | [Open Source Vulnerability (OSV) Database](https://osv.dev/) | Draws from a variety of [sources](https://github.com/google/osv.dev#current-data-sources) across ecosystems. GCS bucket: [https://osv-vulnerabilities.storage.googleapis.com/](https://osv-vulnerabilities.storage.googleapis.com/). **Note:** encompasses GitHub Advisory Database |
 | CVEfixes Dataset | Bhandari, Guru, Naseer, Amara, Moonen, Leon, 2021. CVEfixes Dataset: Automatically Collected Vulnerabilities and Their Fixes from Open-Source Software. [DOI](https://doi.org/10.5281/zenodo.4476564) |
 | [GitHub Issue Dataset](https://doi.org/10.5281/zenodo.5048542) | Anas Nadeem, 2021. GitHub Issue Dataset From Top Repositories of Top Languages. [DOI](https://doi.org/10.5281/zenodo.5048542) |
+| [opencbom](https://huggingface.co/datasets/opencbom/registry) | Cryptographic algorithms detected in the source code of over 100,000 packages from npm, PyPI, Maven, Go, crates.io and NuGet. CC BY 4.0 |
 
 ## Community and project health
 
