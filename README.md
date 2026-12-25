@@ -98,6 +98,7 @@ Project characteristics
 | [PECL](https://pecl.php.net/package-stats.php) and [Pear](https://pear.php.net/package-stats.php?cid=3&pid=40&rid) | PhP download statistics |
 | [crates.io](https://crates.io/data-access) | Rust download statistics |
 | [Clojars API](https://github.com/clojars/clojars-web/wiki/Data#download-stats) | Clojure package download statistics. |
+| [Observatory](https://observatory.md/data) | Daily downloads of about 12,000 Obsidian plugins since October 2020, including plugins that have since been removed |
 
 ## Security
 
